@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Koya",
+    "emoji": "🐨",
+    "price": "₹1,999",
+    "description": "Koya is smart and loves sleeping. A soft blue koala plush perfect for comfort.",
+    "image": "/images/koya.jpg"
+  },
+  {
+    "id": 2,
+    "name": "RJ",
+    "emoji": "🦙",
+    "price": "₹2,199",
+    "description": "RJ is kind and loves cooking. A fluffy white alpaca plush.",
+    "image": "/images/rj.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Shooky",
+    "emoji": "🍪",
+    "price": "₹1,499",
+    "description": "Shooky is small but full of sass. A cute cookie plush.",
+    "image": "/images/shooky.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Mang",
+    "emoji": "🦄",
+    "price": "₹2,299",
+    "description": "Mang loves dancing. A magical unicorn plush with purple vibes.",
+    "image": "/images/mang.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Chimmy",
+    "emoji": "🐶",
+    "price": "₹1,899",
+    "description": "Chimmy is passionate and wears a yellow hoodie.",
+    "image": "/images/chimmy.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Tata",
+    "emoji": "❤️",
+    "price": "₹1,799",
+    "description": "Tata is curious and from planet BT. A heart-shaped plush.",
+    "image": "/images/tata.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Cooky",
+    "emoji": "🐰",
+    "price": "₹2,099",
+    "description": "Cooky is strong and loves boxing. A pink bunny plush.",
+    "image": "/images/cooky.jpg"
+  }
+]
